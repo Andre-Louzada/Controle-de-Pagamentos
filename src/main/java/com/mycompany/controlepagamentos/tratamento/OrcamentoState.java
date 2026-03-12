@@ -8,13 +8,13 @@ package com.mycompany.controlepagamentos.tratamento;
  *
  * @author Selmo
  */
-public abstract class TratamentoState {
-    protected Tratamento tratamento;
+public abstract class OrcamentoState {
+    protected Orcamento tratamento;
     
-    public TratamentoState(Tratamento tratamento){
+    public OrcamentoState(Orcamento tratamento){
         this.tratamento = tratamento;
     }
-    public void setEstado(TratamentoState estado){
+    public void setEstado(OrcamentoState estado){
         tratamento.setEstado(estado);
     }
     public String getEstado(){

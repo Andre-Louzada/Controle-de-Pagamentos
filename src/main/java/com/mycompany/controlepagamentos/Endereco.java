@@ -13,26 +13,36 @@ public class Endereco {
     private String UF;
     private String rua;
     private int numero;
-    private int apt;
+    private String complemento;
+    private String bairro;
+
+    public String getBairro() {
+        return bairro;
+    }
+
+    public void setBairro(String bairro) {
+        this.bairro = bairro;
+    }
 
     public String getCidade() {
         return cidade;
     }
 
-    public Endereco(String cidade, String UF, String rua, int numero, int apt) {
+    public Endereco(String cidade, String UF, String rua, int numero, String complemento, String bairro) {
         this.cidade = cidade;
         this.UF = UF;
         this.rua = rua;
         this.numero = numero;
-        this.apt = apt;
+        this.complemento = complemento;
+        this.bairro = bairro;
     }
     
-    public Endereco(String cidade, String UF, String rua, int numero) {
+    public Endereco(String cidade, String UF, String rua, int numero, String bairro) {
         this.cidade = cidade;
         this.UF = UF;
         this.rua = rua;
         this.numero = numero;
-        this.apt = 0;
+        this.bairro = bairro;
     }
 
     public void setCidade(String cidade) {
@@ -63,12 +73,12 @@ public class Endereco {
         this.numero = numero;
     }
 
-    public int getApt() {
-        return apt;
+    public String getComplemento() {
+        return complemento;
     }
 
-    public void setApt(int apt) {
-        this.apt = apt;
+    public void setComplemeto(String complemento) {
+        this.complemento = complemento;
     }
     
     

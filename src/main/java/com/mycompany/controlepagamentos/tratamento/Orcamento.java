@@ -4,6 +4,7 @@
  */
 package com.mycompany.controlepagamentos.tratamento;
 
+import com.mycompany.controlepagamentos.Paciente;
 import com.mycompany.controlepagamentos.Procedimento;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -14,21 +15,30 @@ import java.util.Map;
  *
  * @author Selmo
  */
-public class Tratamento {
+public class Orcamento {
+    private Paciente paciente;
     private List<Procedimento> procedimetos;
     private Map formaPagto;
     private LocalDateTime dataInicio;
     private LocalDateTime dataFim;
-    private TratamentoState estado;
+    private OrcamentoState estado;
     private BigDecimal preco;
+    private int qtdParcela;
+    private String id;
+    private BigDecimal valorPendente;
+    private int qtdParcelasPendentes;
+    
 
-    public Tratamento(List<Procedimento> procedimetos, Map formaPagto, LocalDateTime dataInicio, LocalDateTime dataFim, TratamentoState estado, BigDecimal preco) {
+    public Orcamento(Paciente paciente,List<Procedimento> procedimetos, Map formaPagto, LocalDateTime dataInicio, LocalDateTime dataFim, OrcamentoState estado, BigDecimal preco, int qtdParcela) {
+        this.paciente = paciente;
         this.procedimetos = procedimetos;
         this.formaPagto = formaPagto;
         this.dataInicio = dataInicio;
         this.dataFim = dataFim;
         this.estado.setEstado( new PendenteState(this));
         this.preco = preco;
+        this.qtdParcela = qtdParcela;
+        
     }
 
     public List<Procedimento> getProcedimetos() {
@@ -63,11 +73,11 @@ public class Tratamento {
         this.dataFim = dataFim;
     }
 
-    public TratamentoState getEstado() {
+    public OrcamentoState getEstado() {
         return estado;
     }
 
-    public void setEstado(TratamentoState estado) {
+    public void setEstado(OrcamentoState estado) {
         this.estado = estado;
     }
 
@@ -90,4 +100,49 @@ public class Tratamento {
     public void cancelar() {
         estado.cancelar();
     }
+
+    public Paciente getPaciente() {
+        return paciente;
+    }
+    
+    public String getNomePaciente() {
+        return paciente.getNome();
+    }
+
+    public void setPaciente(Paciente paciente) {
+        this.paciente = paciente;
+    }
+
+    public int getQtdParcela() {
+        return qtdParcela;
+    }
+
+    public void setQtdParcela(int qtdParcela) {
+        this.qtdParcela = qtdParcela;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
+    }
+
+    public BigDecimal getValorPendente() {
+        return valorPendente;
+    }
+
+    public void setValorPendente(BigDecimal valorPendente) {
+        this.valorPendente = valorPendente;
+    }
+
+    public int getQtdParcelasPendentes() {
+        return qtdParcelasPendentes;
+    }
+
+    public void setQtdParcelasPendentes(int qtdParcelasPendentes) {
+        this.qtdParcelasPendentes = qtdParcelasPendentes;
+    }
+    
 }

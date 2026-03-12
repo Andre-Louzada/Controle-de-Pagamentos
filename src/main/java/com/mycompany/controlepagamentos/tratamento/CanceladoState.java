@@ -8,8 +8,8 @@ package com.mycompany.controlepagamentos.tratamento;
  *
  * @author Selmo
  */
-public class CanceladoState extends TratamentoState {
-    public CanceladoState(Tratamento tratamento){
+public class CanceladoState extends OrcamentoState {
+    public CanceladoState(Orcamento tratamento){
         super(tratamento);
     }
 }

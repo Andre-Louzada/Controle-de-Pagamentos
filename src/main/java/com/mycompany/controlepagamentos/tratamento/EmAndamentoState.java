@@ -8,9 +8,9 @@ package com.mycompany.controlepagamentos.tratamento;
  *
  * @author Selmo
  */
-public class EmAndamentoState extends TratamentoState {
+public class EmAndamentoState extends OrcamentoState {
 
-    public EmAndamentoState(Tratamento tratamento) {
+    public EmAndamentoState(Orcamento tratamento) {
         super(tratamento);
     }
 
