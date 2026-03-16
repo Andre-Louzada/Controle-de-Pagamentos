@@ -1,3 +1,5 @@
+package com.mycompany.controlepagamentos.infrastructure.repository;
+
 //import com.mycompany.controlepagamentos.repository.IOrcamentoRepository;
 //import com.mycompany.controlepagamentos.tratamento.Orcamento;
 //import java.sql.*;

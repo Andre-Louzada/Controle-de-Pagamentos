@@ -2,10 +2,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
  */
-package com.mycompany.controlepagamentos.repository;
+package com.mycompany.controlepagamentos.infrastructure.repository;
 
-import com.mycompany.controlepagamentos.tratamento.Orcamento;
-import com.mycompany.controlepagamentos.tratamento.OrcamentoState;
+import com.mycompany.controlepagamentos.domain.model.orcamento.Orcamento;
+import com.mycompany.controlepagamentos.domain.model.orcamento.OrcamentoState;
 import java.time.LocalDateTime;
 import java.util.List;
 

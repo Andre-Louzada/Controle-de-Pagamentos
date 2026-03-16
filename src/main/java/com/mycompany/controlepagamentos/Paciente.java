@@ -1,6 +1,6 @@
 package com.mycompany.controlepagamentos;
 
-import com.mycompany.controlepagamentos.tratamento.Orcamento;
+import com.mycompany.controlepagamentos.domain.model.orcamento.Orcamento;
 
 import java.time.LocalDateTime;
 import java.util.List;
