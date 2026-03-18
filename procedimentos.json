@@ -1,27 +1,122 @@
 [
-"Canal",
-"Consulta/Urgencia",
-"Coroas Porcelana",
-"Enxerto",
-"Extracao",
-"Faceta Estética",
-"Implante",
-"Inlay",
-"Núcleo",
-"Ortodontia",
-"Outras Cirurgias",
-"Overdenture",
-"Parcelas",
-"Placa Bruxismo",
-"Profilaxia",
-"Prótese Total",
-"Protocolo",
-"Rebond",
-'Resina",
-"Resina Indireta",
-"RMF",
-"Siso",
-"Tartarotomia",
-"Outros"
+  {
+    "id": "1",
+    "nome": "Canal",
+    "preco": ""
+  },
+  {
+    "id": "2",
+    "nome": "Consulta/Urgencia",
+    "preco": ""
+  },
+  {
+    "id": "3",
+    "nome": "Coroas Porcelana",
+    "preco": ""
+  },
+  {
+    "id": "4",
+    "nome": "Enxerto",
+    "preco": ""
+  },
+  {
+    "id": "5",
+    "nome": "Extracao",
+    "preco": ""
+  },
+  {
+    "id": "6",
+    "nome": "Faceta Estética",
+    "preco": ""
+  },
+  {
+    "id": "7",
+    "nome": "Implante",
+    "preco": ""
+  },
+  {
+    "id": "8",
+    "nome": "Inlay",
+    "preco": ""
+  },
+  {
+    "id": "9",
+    "nome": "Núcleo",
+    "preco": ""
+  },
+  {
+    "id": "10",
+    "nome": "Ortodontia",
+    "preco": ""
+  },
+  {
+    "id": "11",
+    "nome": "Outras Cirurgias",
+    "preco": ""
+  },
+  {
+    "id": "12",
+    "nome": "Overdenture",
+    "preco": ""
+  },
+  {
+    "id": "13",
+    "nome": "Parcelas",
+    "preco": ""
+  },
+  {
+    "id": "14",
+    "nome": "Placa Bruxismo",
+    "preco": ""
+  },
+  {
+    "id": "15",
+    "nome": "Profilaxia",
+    "preco": ""
+  },
+  {
+    "id": "16",
+    "nome": "Prótese Total",
+    "preco": ""
+  },
+  {
+    "id": "17",
+    "nome": "Protocolo",
+    "preco": ""
+  },
+  {
+    "id": "18",
+    "nome": "Rebond",
+    "preco": ""
+  },
+  {
+    "id": "19",
+    "nome": "Resina",
+    "preco": ""
+  },
+  {
+    "id": "20",
+    "nome": "Resina Indireta",
+    "preco": ""
+  },
+  {
+    "id": "21",
+    "nome": "RMF",
+    "preco": ""
+  },
+  {
+    "id": "22",
+    "nome": "Siso",
+    "preco": ""
+  },
+  {
+    "id": "23",
+    "nome": "Tartarotomia",
+    "preco": ""
+  },
+  {
+    "id": "24",
+    "nome": "Outros",
+    "preco": ""
+  }
 ]
-

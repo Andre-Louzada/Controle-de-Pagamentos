@@ -4,17 +4,30 @@
  */
 package com.mycompany.controlepagamentos;
 
-import java.time.LocalDateTime;
-import java.util.List;
-import java.util.Map;
+import java.math.BigDecimal;
 
 /**
  *
  * @author Selmo
  */
 public class Procedimento {
+    private String id;
     private String nome;
-    private List<Map> dente;
-    private LocalDateTime dataInicio;
-    private LocalDateTime dataFim; 
+    private BigDecimal preco;
+    
+//    private List<Map> dente;
+//    private LocalDateTime dataInicio;
+//    private LocalDateTime dataFim; 
+
+    public String getId() {
+        return id;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public BigDecimal getPreco() {
+        return preco;
+    }
 }

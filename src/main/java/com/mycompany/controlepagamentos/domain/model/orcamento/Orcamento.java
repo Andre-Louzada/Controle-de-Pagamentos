@@ -10,7 +10,7 @@ import com.mycompany.controlepagamentos.Procedimento;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
-import java.util.Map;
+import java.util.UUID;
 
 /**
  *
@@ -18,8 +18,8 @@ import java.util.Map;
  */
 public class Orcamento {
     private Paciente paciente;
-    private List<Procedimento> procedimetos;
-    private Map formaPagto;
+    private List<Procedimento> procedimentos;
+    private String formaPagto;
     private LocalDateTime dataInicio;
     private LocalDateTime dataFim;
     private OrcamentoState estado;
@@ -31,30 +31,31 @@ public class Orcamento {
     private List<Parcela> parcelas;
     
 
-    public Orcamento(Paciente paciente,List<Procedimento> procedimetos, Map formaPagto, LocalDateTime dataInicio, LocalDateTime dataFim, OrcamentoState estado, BigDecimal preco, int qtdParcela) {
+    public Orcamento(Paciente paciente, List<Procedimento> procedimentos, String formaPagto, LocalDateTime dataInicio, LocalDateTime dataFim, int qtdParcela) {
+        if(paciente == null) throw new IllegalArgumentException("Paciente é obrigatório");
+        if(qtdParcela < 1) throw new IllegalArgumentException("O número de parcelas deve ser Positivo!");
+        if(procedimentos == null || procedimentos.isEmpty()) throw new IllegalArgumentException("Impossível criar um orçamento sem tratamento!");
+        
+        this.id = UUID.randomUUID().toString();
         this.paciente = paciente;
-        this.procedimetos = procedimetos;
+        this.procedimentos = procedimentos;
         this.formaPagto = formaPagto;
         this.dataInicio = dataInicio;
         this.dataFim = dataFim;
-        this.estado.setEstado( new PendenteState(this));
-        this.preco = preco;
+        this.estado = new PendenteState(this);
+        this.preco = calcularPrecoTotal();
         this.qtdParcela = qtdParcela;
     }
 
-    public List<Procedimento> getProcedimetos() {
-        return procedimetos;
-    }
-
     public void setProcedimetos(List<Procedimento> procedimetos) {
-        this.procedimetos = procedimetos;
+        this.procedimentos = procedimetos;
     }
 
-    public Map getFormaPagto() {
+    public String getFormaPagto() {
         return formaPagto;
     }
 
-    public void setFormaPagto(Map formaPagto) {
+    public void setFormaPagto(String formaPagto) {
         this.formaPagto = formaPagto;
     }
 
@@ -86,8 +87,32 @@ public class Orcamento {
         return preco;
     }
 
-    public void setPreco(BigDecimal preco) {
-        this.preco = preco;
+    public Paciente getPaciente() {
+        return paciente;
+    }
+    
+    public String getNomePaciente() {
+        return paciente.getNome();
+    }
+
+    public int getQtdParcela() {
+        return qtdParcela;
+    }
+
+    public void setQtdParcela(int qtdParcela) {
+        this.qtdParcela = qtdParcela;
+    }
+
+    public String getId() {
+        return id;
+    }
+    
+    public BigDecimal getValorPendente() {
+        return valorPendente;
+    }
+
+    public int getQtdParcelasPendentes() {
+        return qtdParcelasPendentes;
     }
     
     public void aprovar() {
@@ -102,48 +127,16 @@ public class Orcamento {
         estado.cancelar();
     }
 
-    public Paciente getPaciente() {
-        return paciente;
+    private BigDecimal calcularPrecoTotal() {
+        BigDecimal valor = BigDecimal.ZERO;
+        for(Procedimento p : procedimentos){
+            if(p.getPreco() != null) {
+                valor = valor.add(p.getPreco());
+            }
+        }
+        return valor;
     }
     
-    public String getNomePaciente() {
-        return paciente.getNome();
-    }
-
-    public void setPaciente(Paciente paciente) {
-        this.paciente = paciente;
-    }
-
-    public int getQtdParcela() {
-        return qtdParcela;
-    }
-
-    public void setQtdParcela(int qtdParcela) {
-        this.qtdParcela = qtdParcela;
-    }
-
-    public String getId() {
-        return id;
-    }
-
-    public void setId(String id) {
-        this.id = id;
-    }
-
-    public BigDecimal getValorPendente() {
-        return valorPendente;
-    }
-
-    public void setValorPendente(BigDecimal valorPendente) {
-        this.valorPendente = valorPendente;
-    }
-
-    public int getQtdParcelasPendentes() {
-        return qtdParcelasPendentes;
-    }
-
-    public void setQtdParcelasPendentes(int qtdParcelasPendentes) {
-        this.qtdParcelasPendentes = qtdParcelasPendentes;
-    }
     
+
 }
