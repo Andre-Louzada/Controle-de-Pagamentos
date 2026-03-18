@@ -4,6 +4,7 @@
  */
 package com.mycompany.controlepagamentos.domain.model.orcamento;
 
+import com.mycompany.controlepagamentos.domain.model.parcela.Parcela;
 import com.mycompany.controlepagamentos.Paciente;
 import com.mycompany.controlepagamentos.Procedimento;
 import java.math.BigDecimal;
@@ -27,6 +28,7 @@ public class Orcamento {
     private String id;
     private BigDecimal valorPendente;
     private int qtdParcelasPendentes;
+    private List<Parcela> parcelas;
     
 
     public Orcamento(Paciente paciente,List<Procedimento> procedimetos, Map formaPagto, LocalDateTime dataInicio, LocalDateTime dataFim, OrcamentoState estado, BigDecimal preco, int qtdParcela) {
@@ -38,7 +40,6 @@ public class Orcamento {
         this.estado.setEstado( new PendenteState(this));
         this.preco = preco;
         this.qtdParcela = qtdParcela;
-        
     }
 
     public List<Procedimento> getProcedimetos() {

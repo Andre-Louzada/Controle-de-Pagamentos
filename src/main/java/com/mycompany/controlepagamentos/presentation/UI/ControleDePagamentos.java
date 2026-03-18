@@ -50,7 +50,6 @@ public class ControleDePagamentos extends javax.swing.JInternalFrame {
 
         setClosable(true);
         setIconifiable(true);
-        setMaximizable(true);
         setTitle("Controle de Pagamentos");
         setPreferredSize(new java.awt.Dimension(1000, 625));
 
@@ -124,21 +123,19 @@ public class ControleDePagamentos extends javax.swing.JInternalFrame {
 
         btnEditar.setText("Editar Orçamento");
 
-        txtPesquisaPorNome.setText("Digite o nome aqui:");
         txtPesquisaPorNome.setToolTipText("");
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 16)); // NOI18N
         jLabel1.setText("Buscar Por");
 
-        jTextField1.setText("aaaa-mm-dd");
         jTextField1.setToolTipText("");
+        jTextField1.setCursor(new java.awt.Cursor(java.awt.Cursor.TEXT_CURSOR));
         jTextField1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jTextField1ActionPerformed(evt);
             }
         });
 
-        jTextField2.setText("aaaa-mm-dd");
         jTextField2.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jTextField2ActionPerformed(evt);
@@ -151,6 +148,7 @@ public class ControleDePagamentos extends javax.swing.JInternalFrame {
             }
         });
 
+        jCheckBox1.setSelected(true);
         jCheckBox1.setText("Nome:");
 
         jCheckBox2.setText("Intervalo:");
@@ -195,12 +193,12 @@ public class ControleDePagamentos extends javax.swing.JInternalFrame {
                                     .addComponent(jCheckBox1))
                                 .addGap(31, 31, 31)
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(jCheckBox2)
                                     .addGroup(layout.createSequentialGroup()
                                         .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, 85, javax.swing.GroupLayout.PREFERRED_SIZE)
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                        .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                    .addComponent(jCheckBox2))
-                                .addGap(33, 33, 33)
+                                        .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, 79, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                .addGap(18, 18, 18)
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addComponent(jCheckBox3)
                                     .addComponent(cBoxEstado, javax.swing.GroupLayout.PREFERRED_SIZE, 96, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -259,6 +257,8 @@ public class ControleDePagamentos extends javax.swing.JInternalFrame {
                     .addComponent(jSeparator2, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(22, 22, 22))
         );
+
+        jTextField1.getAccessibleContext().setAccessibleName("aaaa-mm-dd");
 
         pack();
     }// </editor-fold>//GEN-END:initComponents

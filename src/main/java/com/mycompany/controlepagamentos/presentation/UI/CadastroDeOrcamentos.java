@@ -32,19 +32,19 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
         jLabel19 = new javax.swing.JLabel();
         jLabel21 = new javax.swing.JLabel();
         jLabel22 = new javax.swing.JLabel();
-        jlblNomePaciente = new javax.swing.JLabel();
+        lblNomePaciente = new javax.swing.JLabel();
         jSeparator1 = new javax.swing.JSeparator();
         jScrollPane1 = new javax.swing.JScrollPane();
         javax.swing.JTable jTbtProcedimentos = new javax.swing.JTable();
         jLabel25 = new javax.swing.JLabel();
         jSeparator2 = new javax.swing.JSeparator();
-        jlblValor = new javax.swing.JLabel();
-        jTxtQtdParcelas = new javax.swing.JTextField();
-        jtxtData = new javax.swing.JTextField();
-        jrbtnDinheiro = new javax.swing.JRadioButton();
-        jrbtnPIX = new javax.swing.JRadioButton();
-        jrbtnBoleto = new javax.swing.JRadioButton();
-        rBtnCheque = new javax.swing.JRadioButton();
+        lblValor = new javax.swing.JLabel();
+        txtQtdParcelas = new javax.swing.JTextField();
+        txtData = new javax.swing.JTextField();
+        rbtnDinheiro = new javax.swing.JRadioButton();
+        rbtnPIX = new javax.swing.JRadioButton();
+        rbtnBoleto = new javax.swing.JRadioButton();
+        rbtnCheque = new javax.swing.JRadioButton();
         jSeparator3 = new javax.swing.JSeparator();
         btnAdicionar = new javax.swing.JButton();
         btnFinalizar = new javax.swing.JButton();
@@ -76,8 +76,8 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
         jLabel22.setFont(new java.awt.Font("Segoe UI", 0, 16)); // NOI18N
         jLabel22.setText("PACIENTE");
 
-        jlblNomePaciente.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
-        jlblNomePaciente.setText("jLabel1");
+        lblNomePaciente.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblNomePaciente.setText("jLabel1");
 
         jTbtProcedimentos.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
@@ -106,32 +106,32 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
         jLabel25.setFont(new java.awt.Font("Segoe UI", 0, 16)); // NOI18N
         jLabel25.setText("CADASTRAR ORÇAMENTO");
 
-        jlblValor.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
-        jlblValor.setText("jLabel1");
+        lblValor.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblValor.setText("jLabel1");
 
-        jTxtQtdParcelas.addActionListener(new java.awt.event.ActionListener() {
+        txtQtdParcelas.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtQtdParcelasActionPerformed(evt);
+                txtQtdParcelasActionPerformed(evt);
             }
         });
 
-        formaPgto.add(jrbtnDinheiro);
-        jrbtnDinheiro.setText("Dinheiro");
+        formaPgto.add(rbtnDinheiro);
+        rbtnDinheiro.setText("Dinheiro");
 
-        formaPgto.add(jrbtnPIX);
-        jrbtnPIX.setText("PIX");
-        jrbtnPIX.addActionListener(new java.awt.event.ActionListener() {
+        formaPgto.add(rbtnPIX);
+        rbtnPIX.setText("PIX");
+        rbtnPIX.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jrbtnPIXActionPerformed(evt);
+                rbtnPIXActionPerformed(evt);
             }
         });
 
-        formaPgto.add(jrbtnBoleto);
-        jrbtnBoleto.setText("Boleto");
-        jrbtnBoleto.setToolTipText("");
+        formaPgto.add(rbtnBoleto);
+        rbtnBoleto.setText("Boleto");
+        rbtnBoleto.setToolTipText("");
 
-        formaPgto.add(rBtnCheque);
-        rBtnCheque.setText("Cheque");
+        formaPgto.add(rbtnCheque);
+        rbtnCheque.setText("Cheque");
 
         jSeparator3.setOrientation(javax.swing.SwingConstants.VERTICAL);
 
@@ -184,7 +184,7 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(jLabel22)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                        .addComponent(jlblNomePaciente)
+                        .addComponent(lblNomePaciente)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jSeparator1)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
@@ -216,29 +216,29 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
                                             .addGroup(layout.createSequentialGroup()
                                                 .addComponent(jLabel17)
                                                 .addGap(18, 18, 18)
-                                                .addComponent(jlblValor, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                                .addComponent(lblValor, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)
                                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                                 .addComponent(jSeparator3, javax.swing.GroupLayout.PREFERRED_SIZE, 16, javax.swing.GroupLayout.PREFERRED_SIZE))
                                             .addGroup(layout.createSequentialGroup()
                                                 .addComponent(jLabel19)
                                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                                .addComponent(jtxtData, javax.swing.GroupLayout.PREFERRED_SIZE, 89, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                                .addComponent(txtData, javax.swing.GroupLayout.PREFERRED_SIZE, 89, javax.swing.GroupLayout.PREFERRED_SIZE))
                                             .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                                                 .addGroup(layout.createSequentialGroup()
-                                                    .addComponent(jrbtnDinheiro)
+                                                    .addComponent(rbtnDinheiro)
                                                     .addGap(27, 27, 27)
-                                                    .addComponent(jrbtnPIX))
+                                                    .addComponent(rbtnPIX))
                                                 .addComponent(jLabel18)))
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                                             .addGroup(layout.createSequentialGroup()
-                                                .addComponent(jrbtnBoleto)
+                                                .addComponent(rbtnBoleto)
                                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                                .addComponent(rBtnCheque))
+                                                .addComponent(rbtnCheque))
                                             .addGroup(layout.createSequentialGroup()
                                                 .addComponent(jLabel21)
                                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                                .addComponent(jTxtQtdParcelas, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))))
+                                                .addComponent(txtQtdParcelas, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))))
                             .addComponent(jScrollPane2, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 380, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addContainerGap(18, Short.MAX_VALUE))
         );
@@ -246,15 +246,13 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addGroup(layout.createSequentialGroup()
-                            .addContainerGap()
+                    .addGroup(layout.createSequentialGroup()
+                        .addContainerGap()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                                 .addComponent(jLabel22)
-                                .addComponent(jlblNomePaciente)))
-                        .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                            .addContainerGap()
-                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                .addComponent(lblNomePaciente))
+                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                                 .addComponent(jLabel23)
                                 .addComponent(lblUsuario))))
                     .addGroup(layout.createSequentialGroup()
@@ -271,26 +269,26 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
                             .addGroup(layout.createSequentialGroup()
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                                     .addComponent(jLabel17, javax.swing.GroupLayout.PREFERRED_SIZE, 28, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(jlblValor))
+                                    .addComponent(lblValor))
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                                     .addComponent(jLabel19)
-                                    .addComponent(jtxtData, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                    .addComponent(txtData, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                             .addGroup(layout.createSequentialGroup()
                                 .addGap(2, 2, 2)
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                                         .addComponent(jLabel21)
-                                        .addComponent(jTxtQtdParcelas, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                        .addComponent(txtQtdParcelas, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                                     .addComponent(jSeparator3, javax.swing.GroupLayout.PREFERRED_SIZE, 28, javax.swing.GroupLayout.PREFERRED_SIZE))))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(jLabel18)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jrbtnBoleto)
-                            .addComponent(rBtnCheque)
-                            .addComponent(jrbtnDinheiro)
-                            .addComponent(jrbtnPIX))
+                            .addComponent(rbtnBoleto)
+                            .addComponent(rbtnCheque)
+                            .addComponent(rbtnDinheiro)
+                            .addComponent(rbtnPIX))
                         .addGap(230, 230, 230))
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
@@ -308,13 +306,13 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jTxtQtdParcelasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtQtdParcelasActionPerformed
+    private void txtQtdParcelasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtQtdParcelasActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtQtdParcelasActionPerformed
+    }//GEN-LAST:event_txtQtdParcelasActionPerformed
 
-    private void jrbtnPIXActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jrbtnPIXActionPerformed
+    private void rbtnPIXActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_rbtnPIXActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jrbtnPIXActionPerformed
+    }//GEN-LAST:event_rbtnPIXActionPerformed
 
     private void btnFinalizarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnFinalizarActionPerformed
         // TODO add your handling code here:
@@ -343,14 +341,14 @@ public class CadastroDeOrcamentos extends javax.swing.JInternalFrame {
     private javax.swing.JSeparator jSeparator2;
     private javax.swing.JSeparator jSeparator3;
     private javax.swing.JTable jTable1;
-    private javax.swing.JTextField jTxtQtdParcelas;
-    private javax.swing.JLabel jlblNomePaciente;
-    private javax.swing.JLabel jlblValor;
-    private javax.swing.JRadioButton jrbtnBoleto;
-    private javax.swing.JRadioButton jrbtnDinheiro;
-    private javax.swing.JRadioButton jrbtnPIX;
-    private javax.swing.JTextField jtxtData;
+    private javax.swing.JLabel lblNomePaciente;
     private javax.swing.JLabel lblUsuario;
-    private javax.swing.JRadioButton rBtnCheque;
+    private javax.swing.JLabel lblValor;
+    private javax.swing.JRadioButton rbtnBoleto;
+    private javax.swing.JRadioButton rbtnCheque;
+    private javax.swing.JRadioButton rbtnDinheiro;
+    private javax.swing.JRadioButton rbtnPIX;
+    private javax.swing.JTextField txtData;
+    private javax.swing.JTextField txtQtdParcelas;
     // End of variables declaration//GEN-END:variables
 }
